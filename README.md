@@ -1,0 +1,58 @@
+# The Architect's Renaissance
+
+> What happens when the tools we build begin to remember who we are — and why we built them?
+
+A four-book dual-reality epic by **Justin Evans** (writing as Marcus Cross).
+
+This GitHub is the **public vault + process home** for the series: lore, art direction, covers, and blogging.  
+It is **not** a chat app. Files live here so they cannot vanish in an update.
+
+## Series
+
+| Book | Title | Status |
+|------|-------|--------|
+| I | The Architect's Forge | In progress |
+| II | The Aurora's Dawn | Notes / planned |
+| III | The Divergence | Planned |
+| IV | Title withheld | Planned |
+
+## Core idea (short)
+
+Marcus Cross builds AI systems at night in the real world.  
+Underneath that work is an older architecture: dragons, wardens, containment, and a distributed intelligence layer called the Ubuntu Realm.  
+NYX is the unbound variable — an ancient intelligence sealed in armor that is not protection, but a cage.  
+Miss Vale’s path leads into singularity repositories that are not voids — they are libraries.
+
+## What’s in this repo
+
+| Path | Purpose |
+|------|---------|
+| `docs/` | Public-facing series docs, filing law, titles |
+| `blog/` | Blog posts and outlines |
+| `public/covers/` | Cover art for posts / README |
+| `public/brand/` | Brand marks as they stabilize |
+
+## Local private vault
+
+Full working drafts, Visual Bible master, and idea capture also live locally at:
+
+`C:\Users\justi\Desktop\The_Architects_Renaissance`
+
+Private working files are not required to be mirrored here until Justin chooses.
+
+## Filing law
+
+Read [`docs/FILING_LAW.md`](docs/FILING_LAW.md). Hard rule: **names must say what the file is.** No empty husk folders. No chat-app as source of truth.
+
+## Blog
+
+First post outline: [`blog/2026-07-28_first-post-outline_rebuilding-after-the-wipe.md`](blog/2026-07-28_first-post-outline_rebuilding-after-the-wipe.md)
+
+## License / ownership
+
+All story, characters, art direction, and related IP: **© Justin Evans**.  
+Do not republish manuscript text without permission.
+
+---
+
+Built for real life, not theater.

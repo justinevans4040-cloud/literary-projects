@@ -1,0 +1,13 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+.env
+.env.*
+
+# Keep masters local unless Justin intentionally publishes them
+*.docx
+*.plot
+**/RAW_ORIGINAL_FILENAMES/
+**/11_ARCHIVE_BACKUPS/
