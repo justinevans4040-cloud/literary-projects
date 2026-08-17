@@ -1,11 +1,18 @@
-# The Architect's Renaissance
+# Literary Projects
 
 > What happens when the tools we build begin to remember who we are — and why we built them?
 
-A four-book dual-reality epic by **Justin Evans** (writing as Marcus Cross).
+Primary literary repositories by **Justin Evans** in one place.
 
-This GitHub is the **public vault + process home** for the series: lore, art direction, covers, and blogging.  
+This GitHub is the **public vault + process home** for active book projects.  
 It is **not** a chat app. Files live here so they cannot vanish in an update.
+
+## Included Projects
+
+| Project | Path | Status |
+|------|------|--------|
+| The Architect's Renaissance | repo root (`docs/`, `blog/`, `public/`) | Active |
+| The Sixth Gate | `books/the-sixth-gate/` | Consolidated here |
 
 ## Series
 
