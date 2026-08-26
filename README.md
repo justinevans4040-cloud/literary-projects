@@ -23,6 +23,17 @@ It is **not** a chat app. Files live here so they cannot vanish in an update.
 | III | The Divergence | Planned |
 | IV | Title withheld | Planned |
 
+## Current Cover Art
+
+<table>
+<tr>
+<td align="center" width="25%"><img src="public/covers/architects-forge.webp" alt="Book I — The Architect's Forge by Justin Evans" width="100%" /><br><strong>Book I</strong><br>The Architect's Forge</td>
+<td align="center" width="25%"><img src="public/covers/auroras-dawn.webp" alt="Book II — The Aurora's Dawn by Justin Evans" width="100%" /><br><strong>Book II</strong><br>The Aurora's Dawn</td>
+<td align="center" width="25%"><img src="public/covers/divergence.webp" alt="Book III — The Divergence by Justin Evans" width="100%" /><br><strong>Book III</strong><br>The Divergence</td>
+<td align="center" width="25%"><img src="public/covers/convergence.webp" alt="Book IV cover by Justin Evans" width="100%" /><br><strong>Book IV</strong></td>
+</tr>
+</table>
+
 ## Core idea (short)
 
 Marcus Cross builds AI systems at night in the real world.  
