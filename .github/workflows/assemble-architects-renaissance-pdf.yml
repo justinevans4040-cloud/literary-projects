@@ -1,0 +1,41 @@
+name: Assemble Architect's Renaissance PDF
+
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - 'tmp/pdf_upload/READY'
+
+permissions:
+  contents: write
+
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Reconstruct and verify PDF
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat tmp/pdf_upload/chunk_* > /tmp/architects-renaissance-pitch.b64
+          base64 --decode /tmp/architects-renaissance-pitch.b64 > "docs/The_Architects_Renaissance_Transmedia_Franchise_Pitch.pdf"
+          test "$(stat -c%s "docs/The_Architects_Renaissance_Transmedia_Franchise_Pitch.pdf")" -eq 1045521
+          test "$(sha256sum "docs/The_Architects_Renaissance_Transmedia_Franchise_Pitch.pdf" | awk '{print $1}')" = "f7206ad75ac89f6c1285a895df522dda99903b5943f8305dffe6cfb6fbe953b7"
+
+      - name: Commit final PDF and remove transfer scaffolding
+        shell: bash
+        run: |
+          set -euo pipefail
+          rm -rf tmp/pdf_upload
+          rm -f .github/workflows/assemble-architects-renaissance-pdf.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Add Architect's Renaissance transmedia franchise pitch"
+          git push origin HEAD:master
